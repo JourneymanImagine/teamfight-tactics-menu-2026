@@ -1,0 +1,9 @@
+name: sh-6juv01311c
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# kmf7-61b7
