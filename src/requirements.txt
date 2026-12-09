@@ -1,0 +1,3 @@
+# runtime pins for teamfight-tactics-menu-2026 (6juv-01311c)
+tomli; python_version < '3.11'
+# njgk-9f82
