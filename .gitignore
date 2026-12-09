@@ -1,0 +1,6 @@
+# 6juv-01311c
+*.pyc
+Thumbs.db
+__pycache__/
+.DS_Store
+# hvpy-e0e9
